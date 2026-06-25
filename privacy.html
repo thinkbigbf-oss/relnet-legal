@@ -1,59 +1,144 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RelNet — Privacy Policy</title>
+<title>RelNet 隐私政策 / Privacy Policy</title>
 <style>
-  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.7;color:#1c1c1e;max-width:760px;margin:0 auto;padding:40px 20px;}
-  h1{font-size:28px;} h2{font-size:20px;margin-top:32px;} a{color:#1f6fc7;}
-  .muted{color:#8e8e93;font-size:14px;}
-  code{background:#f2f2f7;padding:1px 5px;border-radius:4px;}
+  :root { color-scheme: light; }
+  body { margin:0; background:#f5f6f8; color:#1c1c1e; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif; line-height:1.7; }
+  .wrap { max-width:760px; margin:0 auto; padding:32px 20px 80px; }
+  h1 { font-size:26px; margin:0 0 4px; }
+  h2 { font-size:19px; margin:32px 0 8px; border-bottom:1px solid #e5e5ea; padding-bottom:6px; }
+  .meta { color:#8e8e93; font-size:14px; margin-bottom:8px; }
+  .switch { margin:18px 0 8px; }
+  .switch a { color:#007aff; text-decoration:none; font-size:14px; }
+  a { color:#007aff; }
+  .lang { display:none; }
+  .lang.active { display:block; }
+  code { background:#ececf0; padding:1px 6px; border-radius:4px; font-size:14px; }
+  ul { padding-left:22px; }
+  footer { margin-top:48px; color:#8e8e93; font-size:13px; }
 </style>
 </head>
 <body>
-<h1>Privacy Policy · 隐私政策</h1>
-<p class="muted">Last updated / 最后更新：2026-06-18</p>
+<div class="wrap">
+  <div class="switch">
+    <a href="#" onclick="setLang('zh');return false;">中文</a> ·
+    <a href="#" onclick="setLang('en');return false;">English</a> ·
+    <a href="index.html">返回 / Home</a>
+  </div>
 
-<p>RelNet ("we", "the app") helps you manage your personal and family relationship network. This policy explains what data we collect, how we use it, and your choices. 本应用帮助你管理个人与家庭人脉网络。本政策说明我们收集哪些数据、如何使用，以及你的选择权。</p>
+  <!-- ===================== 中文 ===================== -->
+  <section id="zh" class="lang active">
+    <h1>RelNet 隐私政策</h1>
+    <div class="meta">最后更新：2026 年 6 月 25 日</div>
+    <p>RelNet（以下简称"本应用"）是一款帮助你管理个人人脉与社交关系的工具。我们非常重视你的隐私。本政策说明我们收集哪些信息、如何使用与保护这些信息，以及你享有的权利。</p>
 
-<h2>1. Information We Collect / 我们收集的信息</h2>
-<ul>
-  <li><b>Account data 账户数据</b>: your email address (for sign-in, email verification, password reset). 你的邮箱（用于登录、邮箱验证、找回密码）。</li>
-  <li><b>Contacts you add 你添加的联系人</b>: names, roles, companies, notes, interaction records and related details you enter. 你录入的姓名、职位、公司、备注、互动记录等。Stored locally on your device (offline-first) and synced to your private cloud account. 本地优先存储于设备，并同步到你的私有云账户。</li>
-  <li><b>Device contacts import 通讯录导入</b>: if you choose to import, selected contacts are added to your network. We only access your address book when you tap "Import" and you select the entries. 仅当你点击「导入」并选择条目时才访问通讯录。</li>
-  <li><b>Purchase data 购买数据</b>: subscription/purchase status (handled by Apple and RevenueCat). 订阅/购买状态（由 Apple 与 RevenueCat 处理）。</li>
-  <li><b>Camera (optional) 相机（可选）</b>: business-card photos you take are sent for one-time text recognition; images are not stored by us. 你拍摄的名片仅用于一次性文字识别，我们不存储图片。</li>
-</ul>
+    <h2>1. 我们收集的信息</h2>
+    <ul>
+      <li><strong>账号信息：</strong>你注册时提供的电子邮箱地址，用于登录、身份验证与账号找回。</li>
+      <li><strong>你录入的人脉数据：</strong>你主动添加的联系人信息（如姓名、职位、公司、行业、城市、备注、互动记录等）。这些内容由你创建，仅用于在应用内为你提供人脉管理功能。</li>
+      <li><strong>设备与使用信息：</strong>为保障服务稳定，我们可能处理必要的技术信息（如崩溃日志、设备类型）。我们不收集用于广告追踪的标识符。</li>
+    </ul>
 
-<h2>2. How We Use Data / 数据用途</h2>
-<p>To provide and sync the service, verify your account, process purchases, generate optional AI outreach suggestions, and improve reliability. We do <b>not</b> sell your data or use it for cross-app advertising/tracking. 用于提供与同步服务、验证账户、处理购买、生成可选的 AI 话术建议、提升稳定性。我们<b>不</b>出售你的数据，也不用于跨应用广告或追踪。</p>
+    <h2>2. 我们如何使用信息</h2>
+    <ul>
+      <li>提供并维护人脉管理、提醒、统计与数据导出等核心功能；</li>
+      <li>进行账号登录、身份验证与安全防护；</li>
+      <li>当你使用"AI 话术生成"等功能时，将你选择的相关联系人信息发送至我们的 AI 服务以生成内容（见第 4 节）。</li>
+    </ul>
 
-<h2>3. Third-Party Services / 第三方服务</h2>
-<ul>
-  <li><b>Supabase</b> — secure cloud database & authentication 云端数据库与鉴权</li>
-  <li><b>RevenueCat & Apple</b> — subscription/in-app purchases 订阅与内购</li>
-  <li><b>Resend</b> — transactional emails (verification, reset) 事务邮件</li>
-  <li><b>DeepSeek AI</b> — optional outreach-script & card recognition 可选话术生成与名片识别</li>
-</ul>
-<p>These providers process data only to deliver their function. 这些服务仅为实现对应功能而处理数据。</p>
+    <h2>3. 数据存储</h2>
+    <p>你的数据采用"本地优先"方式存储在你的设备本地数据库中，并可在你登录后同步至我们的云端服务（由 Supabase 提供托管）。传输过程使用 HTTPS 加密。</p>
 
-<h2>4. Family Sharing / 家庭共享</h2>
-<p>Contacts are private by default. A contact becomes visible to your family group only when you explicitly turn on "Share to Family". Shared entries expose basic fields only (name, role, company, industry, tags, city, owner); your private notes and interaction history are never shared. 联系人默认私有，只有你主动开启「共享给家庭」后家庭成员才可见，且仅展示基本字段，备注与互动记录永不共享。</p>
+    <h2>4. 第三方服务</h2>
+    <ul>
+      <li><strong>Supabase：</strong>提供账号鉴权与云端数据库托管服务。</li>
+      <li><strong>AI 服务（DeepSeek）：</strong>当你主动触发 AI 相关功能时，相关文本会被发送至 AI 接口以生成结果。我们仅发送完成该功能所必需的内容，不会用于训练或其他用途。</li>
+    </ul>
+    <p>我们不会出售你的个人信息，也不会将其用于第三方广告。</p>
 
-<h2>5. Data Retention & Deletion / 保留与删除</h2>
-<p>Your data is kept while your account is active. To delete your account and permanently erase your data, email <a href="mailto:dosmallnw@gmail.com">dosmallnw@gmail.com</a>; we process within 7 business days. 注销账户并永久删除数据，请发邮件至该地址，我们在 7 个工作日内处理。</p>
+    <h2>5. 你的权利</h2>
+    <ul>
+      <li><strong>访问与更正：</strong>你可在应用内随时查看、编辑或删除你录入的人脉数据。</li>
+      <li><strong>导出：</strong>你可将数据导出为 JSON / CSV / Excel 文件。</li>
+      <li><strong>注销账号：</strong>如需删除账号及关联数据，请发送邮件至 <a href="mailto:dosmallnw@gmail.com">dosmallnw@gmail.com</a>，我们将在合理期限内处理。</li>
+    </ul>
 
-<h2>6. Security / 安全</h2>
-<p>Data in transit is encrypted via HTTPS. Session tokens are stored in the device secure keychain. Cloud access is protected by per-user row-level security. 传输全程 HTTPS 加密，会话令牌存于设备安全钥匙串，云端按用户行级安全隔离。</p>
+    <h2>6. 儿童隐私</h2>
+    <p>本应用不面向 13 周岁以下儿童，我们不会有意收集儿童的个人信息。</p>
 
-<h2>7. Children / 儿童</h2>
-<p>RelNet is not directed to children under 13. 本应用不面向 13 岁以下儿童。</p>
+    <h2>7. 安全</h2>
+    <p>我们采用合理的技术与管理措施保护你的信息，登录凭证以安全存储方式（Secure Store）保存在设备上。但请理解，没有任何互联网传输或存储方式是绝对安全的。</p>
 
-<h2>8. Changes / 政策变更</h2>
-<p>We may update this policy and will revise the date above. 我们可能更新本政策并修订上方日期。</p>
+    <h2>8. 政策更新</h2>
+    <p>我们可能不时更新本政策，更新后将在本页面发布并标注最新日期。</p>
 
-<h2>9. Contact / 联系我们</h2>
-<p>Email 邮箱：<a href="mailto:dosmallnw@gmail.com">dosmallnw@gmail.com</a></p>
+    <h2>9. 联系我们</h2>
+    <p>如对本政策有任何疑问，请联系：<a href="mailto:dosmallnw@gmail.com">dosmallnw@gmail.com</a></p>
+  </section>
+
+  <!-- ===================== English ===================== -->
+  <section id="en" class="lang">
+    <h1>RelNet Privacy Policy</h1>
+    <div class="meta">Last updated: June 25, 2026</div>
+    <p>RelNet ("the App") helps you manage your personal contacts and relationships. We take your privacy seriously. This policy explains what we collect, how we use and protect it, and the rights you have.</p>
+
+    <h2>1. Information We Collect</h2>
+    <ul>
+      <li><strong>Account information:</strong> the email address you provide at sign-up, used for login, authentication, and account recovery.</li>
+      <li><strong>Contact data you enter:</strong> information you add about your contacts (e.g. name, role, company, industry, city, notes, interaction history). This content is created by you and used only to provide relationship-management features within the App.</li>
+      <li><strong>Device & usage information:</strong> to keep the service reliable we may process necessary technical data (e.g. crash logs, device type). We do not collect advertising tracking identifiers.</li>
+    </ul>
+
+    <h2>2. How We Use Information</h2>
+    <ul>
+      <li>To provide and maintain core features such as contact management, reminders, insights, and data export;</li>
+      <li>For account login, authentication, and security;</li>
+      <li>When you use features like "AI script generation", the relevant contact details you select are sent to our AI service to generate content (see Section 4).</li>
+    </ul>
+
+    <h2>3. Data Storage</h2>
+    <p>Your data is stored "local-first" in an on-device database and may be synced, once you sign in, to our cloud service (hosted via Supabase). Data in transit is encrypted with HTTPS.</p>
+
+    <h2>4. Third-Party Services</h2>
+    <ul>
+      <li><strong>Supabase:</strong> provides authentication and cloud database hosting.</li>
+      <li><strong>AI service (DeepSeek):</strong> when you actively trigger an AI feature, the relevant text is sent to the AI API to generate a result. We send only what is necessary for the feature and do not use it for training or other purposes.</li>
+    </ul>
+    <p>We do not sell your personal information, nor use it for third-party advertising.</p>
+
+    <h2>5. Your Rights</h2>
+    <ul>
+      <li><strong>Access & correction:</strong> you can view, edit, or delete the contact data you entered at any time within the App.</li>
+      <li><strong>Export:</strong> you can export your data as JSON / CSV / Excel files.</li>
+      <li><strong>Account deletion:</strong> to delete your account and associated data, email <a href="mailto:dosmallnw@gmail.com">dosmallnw@gmail.com</a> and we will process it within a reasonable time.</li>
+    </ul>
+
+    <h2>6. Children's Privacy</h2>
+    <p>The App is not directed to children under 13, and we do not knowingly collect their personal information.</p>
+
+    <h2>7. Security</h2>
+    <p>We use reasonable technical and organizational measures to protect your information; login credentials are kept on-device using Secure Store. However, no method of transmission or storage over the Internet is completely secure.</p>
+
+    <h2>8. Changes to This Policy</h2>
+    <p>We may update this policy from time to time. Updates will be posted on this page with a revised date.</p>
+
+    <h2>9. Contact Us</h2>
+    <p>If you have any questions about this policy, contact: <a href="mailto:dosmallnw@gmail.com">dosmallnw@gmail.com</a></p>
+  </section>
+
+  <footer>© 2026 RelNet. All rights reserved.</footer>
+</div>
+<script>
+  function setLang(l){
+    document.querySelectorAll('.lang').forEach(s=>s.classList.remove('active'));
+    document.getElementById(l).classList.add('active');
+    document.documentElement.lang = l==='zh'?'zh-CN':'en';
+  }
+  // 按浏览器语言默认
+  if((navigator.language||'').toLowerCase().indexOf('zh')!==0){ setLang('en'); }
+</script>
 </body>
 </html>
